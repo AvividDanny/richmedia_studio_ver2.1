@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Richmedia Studio - Wizard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo"></div>
+            <div>
+                <div class="brand-name">Richmedia Studio</div>
+                <div class="muted">建立 Richmedia Demo 精靈</div>
+            </div>
+        </div>
+        <div id="stepper" class="stepper"></div>
+    </aside>
+    <main class="content">
+        <div class="two-col">
+            <section id="form-panel" class="panel"></section>
+            <section class="panel">
+                <div class="preview-title">即時預覽</div>
+                <div id="global-preview" class="preview-box">
+                    <div class="muted">依照您的設定將顯示預覽（素材上傳後可播放簡易動畫）</div>
+                </div>
+            </section>
+        </div>
+        <div class="nav">
+            <div class="inline">
+                <button id="btn-back" class="btn ghost">上一步</button>
+                <span id="step-hint" class="muted"></span>
+            </div>
+            <div class="inline">
+                <button id="btn-save" class="btn">暫存</button>
+                <button id="btn-next" class="btn primary">下一步</button>
+            </div>
+        </div>
+    </main>
+</div>
+
+<template id="tpl-stepper-item">
+    <div class="step">
+        <div class="step-index"></div>
+        <div>
+            <div class="step-title"></div>
+            <div class="step-hint"></div>
+        </div>
+        <div></div>
+    </div>
+    </template>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
